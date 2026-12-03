@@ -1,7 +1,7 @@
 /* Service worker: păstrează aplicația pe telefon, ca să meargă și fără internet.
    VERSIUNE și FISIERE sunt completate automat de build_site.py la fiecare publicare.
    O versiune nouă înseamnă un cache nou; cel vechi se șterge, deci actualizările ajung la utilizatori. */
-const VERSIUNE = "7c82caeebf35";
+const VERSIUNE = "9d90a62e5e20";
 const FISIERE = ["./", "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png", "icons/icon-maskable-192.png", "icons/icon-maskable-512.png", "icons/apple-touch-icon.png", "icons/favicon-32.png"];
 
 // Un prefix legat de adresa aplicației, ca să nu atingem cache-ul altor site-uri de pe același domeniu.
