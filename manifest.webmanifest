@@ -1,8 +1,8 @@
 {
   "id": "./",
-  "name": "Busola — coachul tău de wellness",
+  "name": "Busola",
   "short_name": "Busola",
-  "description": "Busola, coachul tău de wellness: obiceiuri mai bune, pas cu pas. Datele rămân doar pe telefonul tău.",
+  "description": "Aplicația care te ajută să-ți schimbi stilul de viață, pas cu pas. Datele rămân doar pe telefonul tău.",
   "lang": "ro",
   "dir": "ltr",
   "start_url": "./",
